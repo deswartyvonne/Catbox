@@ -1,0 +1,627 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		183012232F109EE70023862A /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 183012222F109EE70023862A /* AppDelegate.swift */; };
+		183012252F109EE70023862A /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 183012242F109EE70023862A /* ViewController.swift */; };
+		183012272F109EE90023862A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 183012262F109EE90023862A /* Assets.xcassets */; };
+		1830122A2F109EE90023862A /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 183012282F109EE90023862A /* Main.storyboard */; };
+		183012352F109EEA0023862A /* CatboxTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 183012342F109EEA0023862A /* CatboxTests.swift */; };
+		1830123F2F109EEA0023862A /* CatboxUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1830123E2F109EEA0023862A /* CatboxUITests.swift */; };
+		183012412F109EEA0023862A /* CatboxUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 183012402F109EEA0023862A /* CatboxUITestsLaunchTests.swift */; };
+		1830124E2F10A0240023862A /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1830124D2F10A0240023862A /* main.swift */; };
+		183012872F10A1D90023862A /* UsageViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 183012862F10A1D90023862A /* UsageViewController.swift */; };
+		183012892F10A5FE0023862A /* SystemM.swift in Sources */ = {isa = PBXBuildFile; fileRef = 183012882F10A5FE0023862A /* SystemM.swift */; };
+		183012A52F148F2D0023862A /* play_128.png in Resources */ = {isa = PBXBuildFile; fileRef = 1830129E2F148F2D0023862A /* play_128.png */; };
+		183012A62F148F2D0023862A /* play_64.png in Resources */ = {isa = PBXBuildFile; fileRef = 1830129F2F148F2D0023862A /* play_64.png */; };
+		183012A72F148F2D0023862A /* play_1024.png in Resources */ = {isa = PBXBuildFile; fileRef = 183012A02F148F2D0023862A /* play_1024.png */; };
+		183012A82F148F2D0023862A /* play_32.png in Resources */ = {isa = PBXBuildFile; fileRef = 183012A12F148F2D0023862A /* play_32.png */; };
+		183012A92F148F2D0023862A /* play_512.png in Resources */ = {isa = PBXBuildFile; fileRef = 183012A22F148F2D0023862A /* play_512.png */; };
+		183012AA2F148F2D0023862A /* play_16.png in Resources */ = {isa = PBXBuildFile; fileRef = 183012A32F148F2D0023862A /* play_16.png */; };
+		183012AB2F148F2D0023862A /* play_256.png in Resources */ = {isa = PBXBuildFile; fileRef = 183012A42F148F2D0023862A /* play_256.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		183012312F109EEA0023862A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 183012172F109EE70023862A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1830121E2F109EE70023862A;
+			remoteInfo = Catbox;
+		};
+		1830123B2F109EEA0023862A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 183012172F109EE70023862A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1830121E2F109EE70023862A;
+			remoteInfo = Catbox;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1830121F2F109EE70023862A /* Catbox.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Catbox.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		183012222F109EE70023862A /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		183012242F109EE70023862A /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		183012262F109EE90023862A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		183012292F109EE90023862A /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		1830122B2F109EE90023862A /* Catbox.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Catbox.entitlements; sourceTree = "<group>"; };
+		183012302F109EEA0023862A /* CatboxTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CatboxTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		183012342F109EEA0023862A /* CatboxTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CatboxTests.swift; sourceTree = "<group>"; };
+		1830123A2F109EEA0023862A /* CatboxUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CatboxUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1830123E2F109EEA0023862A /* CatboxUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CatboxUITests.swift; sourceTree = "<group>"; };
+		183012402F109EEA0023862A /* CatboxUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CatboxUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		1830124D2F10A0240023862A /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		183012862F10A1D90023862A /* UsageViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageViewController.swift; sourceTree = "<group>"; };
+		183012882F10A5FE0023862A /* SystemM.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemM.swift; sourceTree = "<group>"; };
+		1830129E2F148F2D0023862A /* play_128.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = play_128.png; sourceTree = "<group>"; };
+		1830129F2F148F2D0023862A /* play_64.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = play_64.png; sourceTree = "<group>"; };
+		183012A02F148F2D0023862A /* play_1024.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = play_1024.png; sourceTree = "<group>"; };
+		183012A12F148F2D0023862A /* play_32.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = play_32.png; sourceTree = "<group>"; };
+		183012A22F148F2D0023862A /* play_512.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = play_512.png; sourceTree = "<group>"; };
+		183012A32F148F2D0023862A /* play_16.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = play_16.png; sourceTree = "<group>"; };
+		183012A42F148F2D0023862A /* play_256.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = play_256.png; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1830121C2F109EE70023862A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1830122D2F109EEA0023862A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		183012372F109EEA0023862A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		183012162F109EE70023862A = {
+			isa = PBXGroup;
+			children = (
+				183012212F109EE70023862A /* Catbox */,
+				183012332F109EEA0023862A /* CatboxTests */,
+				1830123D2F109EEA0023862A /* CatboxUITests */,
+				183012202F109EE70023862A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		183012202F109EE70023862A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1830121F2F109EE70023862A /* Catbox.app */,
+				183012302F109EEA0023862A /* CatboxTests.xctest */,
+				1830123A2F109EEA0023862A /* CatboxUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		183012212F109EE70023862A /* Catbox */ = {
+			isa = PBXGroup;
+			children = (
+				183012A32F148F2D0023862A /* play_16.png */,
+				183012A12F148F2D0023862A /* play_32.png */,
+				1830129F2F148F2D0023862A /* play_64.png */,
+				1830129E2F148F2D0023862A /* play_128.png */,
+				183012A42F148F2D0023862A /* play_256.png */,
+				183012A22F148F2D0023862A /* play_512.png */,
+				183012A02F148F2D0023862A /* play_1024.png */,
+				183012222F109EE70023862A /* AppDelegate.swift */,
+				183012242F109EE70023862A /* ViewController.swift */,
+				183012262F109EE90023862A /* Assets.xcassets */,
+				183012282F109EE90023862A /* Main.storyboard */,
+				1830122B2F109EE90023862A /* Catbox.entitlements */,
+				1830124D2F10A0240023862A /* main.swift */,
+				183012862F10A1D90023862A /* UsageViewController.swift */,
+				183012882F10A5FE0023862A /* SystemM.swift */,
+			);
+			path = Catbox;
+			sourceTree = "<group>";
+		};
+		183012332F109EEA0023862A /* CatboxTests */ = {
+			isa = PBXGroup;
+			children = (
+				183012342F109EEA0023862A /* CatboxTests.swift */,
+			);
+			path = CatboxTests;
+			sourceTree = "<group>";
+		};
+		1830123D2F109EEA0023862A /* CatboxUITests */ = {
+			isa = PBXGroup;
+			children = (
+				1830123E2F109EEA0023862A /* CatboxUITests.swift */,
+				183012402F109EEA0023862A /* CatboxUITestsLaunchTests.swift */,
+			);
+			path = CatboxUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1830121E2F109EE70023862A /* Catbox */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 183012442F109EEA0023862A /* Build configuration list for PBXNativeTarget "Catbox" */;
+			buildPhases = (
+				1830121B2F109EE70023862A /* Sources */,
+				1830121C2F109EE70023862A /* Frameworks */,
+				1830121D2F109EE70023862A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Catbox;
+			productName = Catbox;
+			productReference = 1830121F2F109EE70023862A /* Catbox.app */;
+			productType = "com.apple.product-type.application";
+		};
+		1830122F2F109EEA0023862A /* CatboxTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 183012472F109EEA0023862A /* Build configuration list for PBXNativeTarget "CatboxTests" */;
+			buildPhases = (
+				1830122C2F109EEA0023862A /* Sources */,
+				1830122D2F109EEA0023862A /* Frameworks */,
+				1830122E2F109EEA0023862A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				183012322F109EEA0023862A /* PBXTargetDependency */,
+			);
+			name = CatboxTests;
+			productName = CatboxTests;
+			productReference = 183012302F109EEA0023862A /* CatboxTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		183012392F109EEA0023862A /* CatboxUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1830124A2F109EEA0023862A /* Build configuration list for PBXNativeTarget "CatboxUITests" */;
+			buildPhases = (
+				183012362F109EEA0023862A /* Sources */,
+				183012372F109EEA0023862A /* Frameworks */,
+				183012382F109EEA0023862A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1830123C2F109EEA0023862A /* PBXTargetDependency */,
+			);
+			name = CatboxUITests;
+			productName = CatboxUITests;
+			productReference = 1830123A2F109EEA0023862A /* CatboxUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		183012172F109EE70023862A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					1830121E2F109EE70023862A = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					1830122F2F109EEA0023862A = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = 1830121E2F109EE70023862A;
+					};
+					183012392F109EEA0023862A = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = 1830121E2F109EE70023862A;
+					};
+				};
+			};
+			buildConfigurationList = 1830121A2F109EE70023862A /* Build configuration list for PBXProject "Catbox" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 183012162F109EE70023862A;
+			productRefGroup = 183012202F109EE70023862A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1830121E2F109EE70023862A /* Catbox */,
+				1830122F2F109EEA0023862A /* CatboxTests */,
+				183012392F109EEA0023862A /* CatboxUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1830121D2F109EE70023862A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				183012272F109EE90023862A /* Assets.xcassets in Resources */,
+				183012AB2F148F2D0023862A /* play_256.png in Resources */,
+				183012A92F148F2D0023862A /* play_512.png in Resources */,
+				183012AA2F148F2D0023862A /* play_16.png in Resources */,
+				183012A62F148F2D0023862A /* play_64.png in Resources */,
+				183012A72F148F2D0023862A /* play_1024.png in Resources */,
+				183012A52F148F2D0023862A /* play_128.png in Resources */,
+				183012A82F148F2D0023862A /* play_32.png in Resources */,
+				1830122A2F109EE90023862A /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1830122E2F109EEA0023862A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		183012382F109EEA0023862A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1830121B2F109EE70023862A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				183012892F10A5FE0023862A /* SystemM.swift in Sources */,
+				183012872F10A1D90023862A /* UsageViewController.swift in Sources */,
+				183012252F109EE70023862A /* ViewController.swift in Sources */,
+				183012232F109EE70023862A /* AppDelegate.swift in Sources */,
+				1830124E2F10A0240023862A /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1830122C2F109EEA0023862A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				183012352F109EEA0023862A /* CatboxTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		183012362F109EEA0023862A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1830123F2F109EEA0023862A /* CatboxUITests.swift in Sources */,
+				183012412F109EEA0023862A /* CatboxUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		183012322F109EEA0023862A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1830121E2F109EE70023862A /* Catbox */;
+			targetProxy = 183012312F109EEA0023862A /* PBXContainerItemProxy */;
+		};
+		1830123C2F109EEA0023862A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1830121E2F109EE70023862A /* Catbox */;
+			targetProxy = 1830123B2F109EEA0023862A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		183012282F109EE90023862A /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				183012292F109EE90023862A /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		183012422F109EEA0023862A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.7;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		183012432F109EEA0023862A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.7;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		183012452F109EEA0023862A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Catbox/Catbox.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "This app needs access to your calendar to detect whether scheduled events exist, in order to provide system monitoring and notification features.";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.me.Catbox;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		183012462F109EEA0023862A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Catbox/Catbox.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "This app needs access to your calendar to detect whether scheduled events exist, in order to provide system monitoring and notification features.";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.me.Catbox;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		183012482F109EEA0023862A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.me.CatboxTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Catbox.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Catbox";
+			};
+			name = Debug;
+		};
+		183012492F109EEA0023862A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.me.CatboxTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Catbox.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Catbox";
+			};
+			name = Release;
+		};
+		1830124B2F109EEA0023862A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.me.CatboxUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = Catbox;
+			};
+			name = Debug;
+		};
+		1830124C2F109EEA0023862A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.me.CatboxUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = Catbox;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1830121A2F109EE70023862A /* Build configuration list for PBXProject "Catbox" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				183012422F109EEA0023862A /* Debug */,
+				183012432F109EEA0023862A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		183012442F109EEA0023862A /* Build configuration list for PBXNativeTarget "Catbox" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				183012452F109EEA0023862A /* Debug */,
+				183012462F109EEA0023862A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		183012472F109EEA0023862A /* Build configuration list for PBXNativeTarget "CatboxTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				183012482F109EEA0023862A /* Debug */,
+				183012492F109EEA0023862A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1830124A2F109EEA0023862A /* Build configuration list for PBXNativeTarget "CatboxUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1830124B2F109EEA0023862A /* Debug */,
+				1830124C2F109EEA0023862A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 183012172F109EE70023862A /* Project object */;
+}
